@@ -5,7 +5,8 @@ set -euo pipefail
 # Uso: ./scripts/new-script.sh nombre-script
 
 if [[ $# -ne 1 || "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
-  echo "Uso: $0 <nombre-script (sin .sh)>"; exit 1
+  echo "Uso: $0 <nombre-script (sin .sh)>" >&2
+  exit 1
 fi
 
 name="$1"

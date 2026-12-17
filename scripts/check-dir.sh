@@ -6,7 +6,7 @@ set -euo pipefail
 
 if [[ $# -ne 1 ]]; then
   echo "Uso: $0 <ruta_directorio>" >&2
-  exit 2
+  exit 1
 fi
 
 dir="$1"
