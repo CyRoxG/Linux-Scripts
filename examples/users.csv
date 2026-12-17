@@ -1,0 +1,4 @@
+user,password,group
+alice,ChangeMe123!,developers
+bob,ChangeMe123!,developers
+# líneas que empiezan con # se ignoran
